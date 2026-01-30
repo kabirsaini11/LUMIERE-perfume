@@ -1,0 +1,854 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    overflow: hidden;
+}
+
+body {
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+    background: linear-gradient(to bottom, #ffffff, #b57a68);
+    font-family: "Italiana", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-left {
+    display: flex;
+    align-items: center;
+    /* gap: 8px; */
+}
+
+.logo {
+    height: 12vh;
+    width: auto;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-size: 40px;
+    font-weight: 400;
+    color: #d0ad6d;
+    letter-spacing: 2px;
+    font-family: "Italiana", sans-serif;
+}
+
+.nav-right {
+    display: flex;
+    align-items: center;
+    padding-right: 40px;
+}
+
+.menu-icon {
+    height: 16px;
+    width: auto;
+    object-fit: contain;
+    cursor: pointer;
+    will-change: transform;
+    backface-visibility: hidden;
+}
+
+.main-heading {
+    font-family: "Italiana", sans-serif;
+    font-size: 40vh;
+    color: #D0AD6D;
+    font-weight: 400;
+    position: absolute;
+    z-index: 5;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+}
+
+.bottle-image {
+    position: absolute;
+    z-index: 5;
+    top: 35%;
+    left: 60%;
+    width: auto;
+    height: 70vh;
+    transform: translate(-50%, -50%) rotate(15deg);
+    pointer-events: none;
+    object-fit: contain;
+    will-change: transform, opacity, top, bottom;
+    backface-visibility: hidden;
+    transform-style: preserve-3d;
+}
+
+.bottle-clouds {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 9;
+}
+
+.bottle-cloud-1 {
+    width: 400px;
+    height: auto;
+    top: 390px;
+    left: 104px;
+    z-index: 2;
+    opacity: 0.4;
+    transform: scale(1.2) rotate(-10deg);
+    filter: blur(2px);
+}
+
+.bottle-cloud-2 {
+    width: 80vh;
+    height: 70vh;
+    top: 25%;
+    left: 52%;
+    z-index: 9;
+    opacity: 0.8;
+    transform: scale(1.15) rotate(8deg);
+    filter: blur(1.8px);
+}
+
+.bottle-cloud-3 {
+    width: 80vh;
+    height: 70vh;
+    top: 25%;
+    left: 28%;
+    z-index: 9;
+    opacity: 0.4;
+    transform: scale(1.1) rotate(-12deg);
+    filter: blur(2.2px);
+}
+.bottle-cloud-4 {
+    width: 80vh;
+    height: 70vh;
+    top: 60%;
+    left: 28%;
+    z-index: 9;
+    opacity: 0.6;
+    transform: scale(1.1) rotate(-12deg);
+    filter: blur(2.2px);
+}.bottle-cloud-5 {
+    width: 90vh;
+    height: 80vh;
+    top: 50%;
+    left: 10%;
+    z-index: 9;
+    opacity: 0.4;
+    transform: scale(1.1) rotate(-12deg);
+    filter: blur(2.2px);
+}
+.bottle-cloud-6{
+    width: 80vh;
+    height: 70vh;
+    top: 60%;
+    left: 68%;
+    z-index: 9;
+    opacity: 0.7;
+    transform: scale(1.1) rotate(-12deg);
+    filter: blur(2.2px);
+}
+.bottle-cloud-7{
+    width: 80vh;
+    height: 70vh;
+    top: 60%;
+    left: 50%;
+    z-index: 9;
+    opacity: 0.4;
+    transform: scale(1.1) rotate(-12deg);
+    filter: blur(2.2px);
+}
+
+/* Cloud Layer Effects */
+.cloud-container {
+    position: absolute;
+    bottom: -15%;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    z-index: 1;
+    pointer-events: none;
+}
+
+.cloud {
+    position: absolute;
+    object-fit: contain;
+    user-select: none;
+    mix-blend-mode: multiply;
+    filter: blur(0.5px) sepia(20%) saturate(120%) hue-rotate(350deg) brightness(0.95);
+}
+
+/* Background Layer - Far back, very soft and blurred */
+.cloud-1 {
+    width: 650px;
+    height: auto;
+    bottom: 25%;
+    left: 1009px;
+    z-index: 1;
+    opacity: 0.25;
+    transform: scale(1.4) rotate(-12deg);
+    filter: blur(3px);
+}
+
+.cloud-2 {
+    width: 480px;
+    height: auto;
+    bottom: 20%;
+    right: -8%;
+    z-index: 1;
+    opacity: 0.22;
+    transform: scale(1.5) rotate(15deg);
+    filter: blur(3.5px);
+}
+
+.cloud-3 {
+    width: 680px;
+    height: auto;
+    bottom: 15%;
+    left: 15%;
+    z-index: 1;
+    opacity: 0.2;
+    transform: scale(1.6) rotate(-8deg);
+    filter: blur(4px);
+}
+
+/* Mid Layer - Medium depth, clustered in center */
+.cloud-4 {
+    width: 493px;
+    height: auto;
+    bottom: 22%;
+    left: 5%;
+    z-index: 2;
+    opacity: 0.4;
+    transform: scale(1.2) rotate(10deg);
+    filter: blur(2px);
+}
+
+.cloud-5 {
+    width: 380px;
+    height: auto;
+    bottom: 24%;
+    left: 25%;
+    z-index: 2;
+    opacity: 0.45;
+    transform: scale(1.15) rotate(-5deg);
+    filter: blur(1.8px);
+}
+
+.cloud-6 {
+    width: 550px;
+    height: auto;
+    bottom: 20%;
+    left: 45%;
+    z-index: 2;
+    opacity: 0.42;
+    transform: scale(1.25) rotate(8deg);
+    filter: blur(2.2px);
+}
+
+.cloud-7 {
+    width: 360px;
+    height: auto;
+    bottom: 22%;
+    right: 10%;
+    z-index: 2;
+    opacity: 0.38;
+    transform: scale(1.18) rotate(-12deg);
+    filter: blur(1.9px);
+}
+
+.cloud-8 {
+    width: 600px;
+    height: auto;
+    bottom: 12%;
+    left: 20%;
+    z-index: 2;
+    opacity: 0.43;
+    transform: scale(1.22) rotate(6deg);
+    filter: blur(2.1px);
+}
+
+/* Foreground Layer - Closer, more defined, clustered in lower section */
+.cloud-9 {
+    width: 350px;
+    height: auto;
+    bottom: 8%;
+    left: 8%;
+    z-index: 3;
+    opacity: 0.55;
+    transform: scale(1.1) rotate(-7deg);
+    filter: blur(1.5px);
+}
+
+.cloud-10 {
+    width: 320px;
+    height: auto;
+    bottom: 5%;
+    left: 30%;
+    z-index: 3;
+    opacity: 0.6;
+    transform: scale(1.05) rotate(9deg);
+    filter: blur(1.2px);
+}
+
+.cloud-11 {
+    width: 520px;
+    height: auto;
+    bottom: 3%;
+    left: 50%;
+    z-index: 3;
+    opacity: 0.58;
+    transform: scale(1.12) rotate(-10deg);
+    filter: blur(1.4px);
+}
+
+.cloud-12 {
+    width: 340px;
+    height: auto;
+    bottom: 1%;
+    right: 15%;
+    z-index: 3;
+    opacity: 0.62;
+    transform: scale(1.08) rotate(7deg);
+    filter: blur(1.3px);
+}
+
+.cloud-13 {
+    width: 360px;
+    height: auto;
+    bottom: 0%;
+    left: 12%;
+    z-index: 3;
+    opacity: 0.57;
+    transform: scale(1.15) rotate(-9deg);
+    filter: blur(1.6px);
+}
+
+.cloud-14 {
+    width: 330px;
+    height: auto;
+    bottom: 0%;
+    left: 40%;
+    z-index: 3;
+    opacity: 0.59;
+    transform: scale(1.07) rotate(11deg);
+    filter: blur(1.3px);
+}
+
+.cloud-15 {
+    width: 370px;
+    height: auto;
+    bottom: 0%;
+    right: 8%;
+    z-index: 3;
+    opacity: 0.61;
+    transform: scale(1.13) rotate(-8deg);
+    filter: blur(1.5px);
+}
+
+/* Additional clouds for dense cluster effect */
+.cloud-16 {
+    width: 290px;
+    height: auto;
+    bottom: 19%;
+    left: 18%;
+    z-index: 2;
+    opacity: 0.41;
+    transform: scale(1.1) rotate(13deg);
+    filter: blur(1.9px);
+}
+
+.cloud-17 {
+    width: 310px;
+    height: auto;
+    bottom: 16%;
+    left: 38%;
+    z-index: 2;
+    opacity: 0.39;
+    transform: scale(1.14) rotate(-11deg);
+    filter: blur(2px);
+}
+
+.cloud-18 {
+    width: 280px;
+    height: auto;
+    bottom: 14%;
+    right: 20%;
+    z-index: 2;
+    opacity: 0.44;
+    transform: scale(1.09) rotate(9deg);
+    filter: blur(1.8px);
+}
+
+.cloud-19 {
+    width: 620px;
+    height: auto;
+    bottom: 10%;
+    left: -5%;
+    z-index: 1;
+    opacity: 0.24;
+    transform: scale(1.35) rotate(-14deg);
+    filter: blur(3.2px);
+}
+
+.cloud-20 {
+    width: 300px;
+    height: auto;
+    bottom: 8%;
+    left: 22%;
+    z-index: 3;
+    opacity: 0.56;
+    transform: scale(1.06) rotate(-6deg);
+    filter: blur(1.4px);
+}
+
+.cloud-21 {
+    width: 320px;
+    height: auto;
+    bottom: 6%;
+    left: 48%;
+    z-index: 3;
+    opacity: 0.58;
+    transform: scale(1.11) rotate(12deg);
+    filter: blur(1.5px);
+}
+
+.cloud-22 {
+    width: 290px;
+    height: 508px;
+    top: 371px;
+    left: -68px;
+    z-index: 3;
+    opacity: 0.6;
+    transform: scale(1.04) rotate(-9deg);
+    filter: blur(1.3px);
+}
+
+.cloud-23 {
+    width: 480px;
+    height: auto;
+    bottom: 1%;
+    left: 15%;
+    z-index: 3;
+    opacity: 0.55;
+    transform: scale(1.16) rotate(8deg);
+    filter: blur(1.6px);
+}
+
+.cloud-24 {
+    width: 310px;
+    height: auto;
+    bottom: 0%;
+    left: 35%;
+    z-index: 3;
+    opacity: 0.59;
+    transform: scale(1.08) rotate(-10deg);
+    filter: blur(1.4px);
+}
+
+.cloud-25 {
+    width: 340px;
+    height: auto;
+    bottom: 0%;
+    right: 5%;
+    z-index: 3;
+    opacity: 0.57;
+    transform: scale(1.12) rotate(7deg);
+    filter: blur(1.5px);
+}
+
+/* Left side clouds */
+.cloud-26 {
+    width: 600px;
+    height: auto;
+    bottom: 30%;
+    left: -12%;
+    z-index: 1;
+    opacity: 0.23;
+    transform: scale(1.4) rotate(-15deg);
+    filter: blur(3px);
+}
+
+.cloud-27 {
+    width: 380px;
+    height: auto;
+    bottom: 20%;
+    left: -8%;
+    z-index: 2;
+    opacity: 0.38;
+    transform: scale(1.2) rotate(12deg);
+    filter: blur(2px);
+}
+
+.cloud-28 {
+    width: 420px;
+    height: auto;
+    bottom: 2%;
+    left: -10%;
+    z-index: 1;
+    opacity: 0.26;
+    transform: scale(1.3) rotate(-18deg);
+    filter: blur(3.2px);
+}
+
+.cloud-29 {
+    width: 360px;
+    height: auto;
+    bottom: 0%;
+    left: -6%;
+    z-index: 2;
+    opacity: 0.4;
+    transform: scale(1.18) rotate(10deg);
+    filter: blur(2.1px);
+}
+
+.cloud-30 {
+    width: 550px;
+    height: auto;
+    bottom: 0%;
+    left: -9%;
+    z-index: 1;
+    opacity: 0.28;
+    transform: scale(1.25) rotate(-12deg);
+    filter: blur(2.8px);
+}
+
+/* Right side clouds */
+.cloud-31 {
+    width: 590px;
+    height: auto;
+    bottom: 28%;
+    right: -10%;
+    z-index: 1;
+    opacity: 0.24;
+    transform: scale(1.35) rotate(16deg);
+    filter: blur(3.1px);
+}
+
+.cloud-32 {
+    width: 370px;
+    height: auto;
+    bottom: 16%;
+    right: -7%;
+    z-index: 2;
+    opacity: 0.39;
+    transform: scale(1.19) rotate(-11deg);
+    filter: blur(2px);
+}
+
+.cloud-33 {
+    width: 410px;
+    height: auto;
+    bottom: 0%;
+    right: -9%;
+    z-index: 1;
+    opacity: 0.27;
+    transform: scale(1.32) rotate(14deg);
+    filter: blur(3px);
+}
+
+.cloud-34 {
+    width: 350px;
+    height: auto;
+    bottom: 0%;
+    right: -5%;
+    z-index: 2;
+    opacity: 0.41;
+    transform: scale(1.16) rotate(-9deg);
+    filter: blur(2.2px);
+}
+
+.cloud-35 {
+    width: 439px;
+    height: auto;
+    bottom: 10%;
+    right: -8%;
+    z-index: 1;
+    opacity: 0.59;
+    transform: scale(1.28) rotate(13deg);
+    filter: blur(2.9px);
+}
+
+/* Bottom clouds */
+.cloud-36 {
+    width: 640px;
+    height: auto;
+    bottom: 5%;
+    left: 2%;
+    z-index: 1;
+    opacity: 0.3;
+    transform: scale(1.4) rotate(-10deg);
+    filter: blur(3px);
+}
+
+.cloud-37 {
+    width: 420px;
+    height: auto;
+    top: 139px;
+    left: 18%;
+    z-index: 2;
+    opacity: 0.42;
+    transform: scale(1.22) rotate(8deg);
+    filter: blur(2.1px);
+}
+
+.cloud-38 {
+    width: 620px;
+    height: auto;
+    bottom: 3%;
+    left: 585px;
+    z-index: 1;
+    opacity: 0.32;
+    transform: scale(1.38) rotate(-12deg);
+    filter: blur(3.2px);
+}
+
+.cloud-39 {
+    width: 400px;
+    height: auto;
+    bottom: 6%;
+    right: 20%;
+    z-index: 2;
+    opacity: 0.44;
+    transform: scale(1.2) rotate(9deg);
+    filter: blur(2px);
+}
+
+.cloud-40 {
+    width: 440px;
+    height: auto;
+    top: 355px;
+    right: 3%;
+    z-index: 1;
+    opacity: 0.31;
+    transform: scale(1.35) rotate(-11deg);
+    filter: blur(3.1px);
+    color: rgba(255, 255, 255, 1);
+}
+
+/* Additional bottom clouds */
+.cloud-41 {
+    width: 520px;
+    height: auto;
+    bottom: 4%;
+    left: 10%;
+    z-index: 2;
+    opacity: 0.38;
+    transform: scale(1.25) rotate(7deg);
+    filter: blur(2.3px);
+}
+
+.cloud-42 {
+    width: 380px;
+    height: auto;
+    bottom: 7%;
+    left: 28%;
+    z-index: 3;
+    opacity: 0.48;
+    transform: scale(1.15) rotate(-8deg);
+    filter: blur(1.8px);
+}
+
+.cloud-43 {
+    width: 460px;
+    height: auto;
+    bottom: 1%;
+    left: 45%;
+    z-index: 1;
+    opacity: 0.33;
+    transform: scale(1.3) rotate(11deg);
+    filter: blur(2.8px);
+}
+
+.cloud-44 {
+    width: 350px;
+    height: auto;
+    bottom: 5%;
+    right: 12%;
+    z-index: 2;
+    opacity: 0.46;
+    transform: scale(1.18) rotate(-6deg);
+    filter: blur(2px);
+}
+
+.cloud-45 {
+    width: 500px;
+    height: auto;
+    bottom: 0%;
+    right: -5%;
+    z-index: 1;
+    opacity: 0.28;
+    transform: scale(1.32) rotate(13deg);
+    filter: blur(3px);
+}
+
+/* Footer sky clouds - dense layer at very bottom */
+.cloud-46 {
+    width: 580px;
+    height: auto;
+    bottom: 0%;
+    left: -3%;
+    z-index: 2;
+    opacity: 0.45;
+    transform: scale(1.28) rotate(-9deg);
+    filter: blur(2.5px);
+}
+
+.cloud-47 {
+    width: 420px;
+    height: auto;
+    bottom: 1%;
+    left: 5%;
+    z-index: 3;
+    opacity: 0.52;
+    transform: scale(1.2) rotate(6deg);
+    filter: blur(2px);
+}
+
+.cloud-48 {
+    width: 480px;
+    height: auto;
+    bottom: 0%;
+    left: 15%;
+    z-index: 2;
+    opacity: 0.48;
+    transform: scale(1.25) rotate(-7deg);
+    filter: blur(2.2px);
+}
+
+.cloud-49 {
+    width: 360px;
+    height: auto;
+    bottom: 2%;
+    left: 25%;
+    z-index: 3;
+    opacity: 0.55;
+    transform: scale(1.15) rotate(8deg);
+    filter: blur(1.9px);
+}
+
+.cloud-50 {
+    width: 540px;
+    height: auto;
+    bottom: 0%;
+    left: 32%;
+    z-index: 2;
+    opacity: 0.46;
+    transform: scale(1.3) rotate(-10deg);
+    filter: blur(2.4px);
+}
+
+.cloud-51 {
+    width: 390px;
+    height: auto;
+    bottom: 1%;
+    left: 42%;
+    z-index: 3;
+    opacity: 0.53;
+    transform: scale(1.18) rotate(5deg);
+    filter: blur(2.1px);
+}
+
+.cloud-52 {
+    width: 510px;
+    height: auto;
+    bottom: 0%;
+    left: 50%;
+    z-index: 2;
+    opacity: 0.49;
+    transform: scale(1.27) rotate(-8deg);
+    filter: blur(2.3px);
+}
+
+.cloud-53 {
+    width: 370px;
+    height: auto;
+    bottom: 2%;
+    right: 25%;
+    z-index: 3;
+    opacity: 0.56;
+    transform: scale(1.16) rotate(7deg);
+    filter: blur(1.8px);
+}
+
+.cloud-54 {
+    width: 490px;
+    height: auto;
+    bottom: 0%;
+    right: 8%;
+    z-index: 2;
+    opacity: 0.47;
+    transform: scale(1.24) rotate(-6deg);
+    filter: blur(2.2px);
+}
+
+/* Footer */
+.footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+    z-index: 10;
+    box-sizing: border-box;
+}
+
+.footer-text {
+    font-family: "Urbanist", sans-serif;
+    font-size:2.5vh;
+    font-weight: 200;
+    line-height: 1.2;
+    color: #ffffff;
+    max-width: 45%;
+    margin: 0;
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+}
+
+.cta-button {
+    font-family: "Urbanist", sans-serif;
+    font-size: 2.5vh;
+    background: transparent;
+    border: 2px solid #ffffff;
+    border-radius: 50px;
+    color: #ffffff;
+    padding: 15px 30px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10vw;
+    transition: all 0.3s ease;
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+}
+
+.cta-button:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.cta-button svg {
+    width: 24px;
+    height: 24px;
+    border: 2px solid #ffffff;
+    border-radius: 100%;
+    
+}
