@@ -1,0 +1,68 @@
+-this is the ui design i want to code , i created a basic file structure of html , css and assets
+now first create gradient  using color #fffff and #b57a68 linear gradient
+
+ 
+NAVBAR
+-now create a nav bar using logo.png in assets folder , next to logo its brand name LUMIÉRE , add the menu bar at the right side of nav bar color of text is #d0ad6d for the brand name
+
+
+-now logo size is too short , increase the size of the logo that match the .brand-name. Next decrease the size of the menu bar its too large
+
+-make the logo and . brand-name closer they are too much far not same as in the design
+
+-make the padding equal both side of the .nav make it centre from the top
+
+CLOUD
+
+- Now for the next part create a cloud layer effect with
+1. multiple cloud image at different depth
+Output
+Debu2. position the cloud strategically across the page
+3. use css for the initial styling
+4. cloud should look soft and dreamy
+background should match as above ui design file i attach use cloud image from assets cloudImg.png
+
+-Make cloud cluster like this as the file design i attach, make a sky like effect into it
+-change the size of some cloud increase the size of some cloud
+
+
+H1
+
+-Now add the h1 heading LUMIÉRE with font Italiana, color should be #D0AD6D, with font size 299px, this h1 will be above the clouds
+
+FOOTER
+
+-Now its time for the footer it contain a para graph to left and CTA V> btn to left. Content in paragraphs is "Designed for modern femininity, this perfume balances softness and strength in perfect harmony. A timeless scent, housed in a bottle as refined as the woman who wears it."
+
+font-family: urbanist use google font for that
+font size: 3vh1
+
+CTA btn
+
+white broader and rounded border radius, inside it text is Discover the Fragrance with a arrow btn to the right
+font-family: urbanist
+font-size: 3vh
+
+-Change the line height of the .footer-text, bring the line little bit closer 
+
+-change the font weigh too 200 in footer-text
+
+PRODUCT IMAGE
+
+-next is add the image of bottle on the top of h1. use the bottlelmage.png from the assest. position it as the reference image i attach
+
+-now add another layer of cloud at the bottom left of the bottle-image so it look like bottle is in between the cloud 
+
+GSAP ANIMATION
+
+-now setup gsap for the animation	 
+
+-@script.js in first animation there will be no bottle after some delay it will come from the bottom of the footer and stop at its default position that is in @style.css file
+
+-there should be no animation on cloud and text
+
+-after the bottle animation , animate the h1 heading and footer-text make it like coming from bottom, both of them animate after the bottle animation complete
+
+ -now animation looks good , optimize all of them
+
+-Text is coming too late and slow . increase a pace little bit and decrease the animation starting time
